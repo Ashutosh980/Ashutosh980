@@ -1,45 +1,32 @@
-# Hi, I'm Ashutosh Tiwari 👋
+# Ashutosh Tiwari
 
-Flutter developer from India. I've been building mobile apps with Flutter and Dart since 2021, and these days I also write Python backends (FastAPI) and tools for trading and market data.
+**Flutter Developer · Fintech & stock trading apps · Mumbai, India**
 
-- 📱 **Mobile:** Flutter apps with clean state management, API layers and CI/CD
-- 🐍 **Backend:** Python, FastAPI and Node.js services behind my apps
-- 📈 **Fintech:** strategy backtesting, paper trading and stock screening for NSE
-- 💬 **Ask me about:** Flutter, Dart, state management, API integration
+I've built production Flutter apps for fintech since 2022, including stock trading, trade finance, real-time market data and secure login. I also build and publish my own apps on Google Play.
 
-## 🛠 Tech stack
+## Apps in production
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
+| App | My role | Installs |
+| --- | --- | --- |
+| [StoxBox](https://play.google.com/store/apps/details?id=com.bpwealth.stoxbox) | Flutter Developer at BP Wealth: basket orders, margin trading (MTF), DDPI pledging, price alerts, biometric + OTP login | 100K+ |
+| [BillMart](https://play.google.com/store/apps/details?id=com.billmart.finance) | Flutter Developer at Billmart Fintech: built the app from scratch with BLoC and offline-first storage | 1K+ |
+| [API Pilot](https://play.google.com/store/apps/details?id=com.ace.minipostman) | Creator: mobile REST API client with cURL import, collections and environments | 10K+ |
+| [Galaxy Fighter](https://play.google.com/store/apps/details?id=com.ace.galaxyfighter) | Creator: space shooter with boss fights and a global leaderboard | 50+ |
 
-## 🚀 Featured projects
+*Source code for these apps is not linked here.*
 
-| Project | What it is |
-| --- | --- |
-| [rave](https://github.com/Ashutosh980/rave) | Private watch-party streaming platform (Flutter) |
-| [select_all_dropdown](https://github.com/Ashutosh980/select_all_dropdown) | Flutter multi-select dropdown with a "select all" option |
-| [Spaceshipgame](https://github.com/Ashutosh980/Spaceshipgame) | Space shooter game in C++ |
-| [node-notes](https://github.com/Ashutosh980/node-notes) | My notes and examples from learning Node.js |
+## Open source
 
-## 📊 GitHub stats
+- [rave](https://github.com/Ashutosh980/rave): watch-party app with synced video and live chat (Flutter, Node.js, Socket.IO)
+- [select_all_dropdown](https://github.com/Ashutosh980/select_all_dropdown): Flutter multi-select dropdown package
 
-<p>
-  <img height="160" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs?username=ashutosh980&layout=compact&langs_count=6" alt="Top languages" />
-  <img height="160" src="https://streak-stats.demolab.com/?user=ashutosh980" alt="Contribution streak" />
-</p>
+## Skills
 
-<div align="center">
-  <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Ashutosh980/Ashutosh980/output/github-contribution-grid-snake.svg" />
-</div>
+- **Mobile:** Flutter, Dart, BLoC, GetX, Provider, Navigator 2.0
+- **Data & APIs:** REST, WebSocket, Firebase, Hive, SQLite
+- **Security:** biometric login, OTP, OAuth 2.0, JWT, SSL/TLS
+- **Backend & tools:** Node.js, Python (FastAPI), Git, CI/CD
 
-## 📫 Connect
+## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ashutosh-tiwari-045a7a192/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white)](https://instagram.com/ashutosh_tiwari999)
+[LinkedIn](https://www.linkedin.com/in/ashutosh-01-tiwari/)
